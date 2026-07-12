@@ -1,4 +1,4 @@
-[11:32 am, 12/07/2026] Deepra: Modern power distribution grids are highly complex, interdependent systems operating under constant stress from unpredictable industrial loads, phase imbalances, and renewable energy Injection. When an operational anomaly occurs, its impact is rarely localized. Instead, it triggers catastrophic cascading failures:
+ Modern power distribution grids are highly complex, interdependent systems operating under constant stress from unpredictable industrial loads, phase imbalances, and renewable energy Injection. When an operational anomaly occurs, its impact is rarely localized. Instead, it triggers catastrophic cascading failures:
 
 [Localized Impedance Spike/Lagging Phase Shift]
 
